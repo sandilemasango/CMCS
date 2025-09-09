@@ -1,0 +1,17 @@
+﻿<Page x:Class="CMCS.HomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="HomePage">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Contract Monthly Claim System"
+                       FontSize="22" FontWeight="Bold" Margin="0,0,0,20" />
+            <Button Content="Lecturer Portal" Width="200" Height="40" Margin="0,10"
+                    Click="GoLecturer"/>
+            <Button Content="Manager Portal" Width="200" Height="40" Margin="0,10"
+                    Click="GoManager"/>
+        </StackPanel>
+    </Grid>
+</Page>
+
